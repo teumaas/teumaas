@@ -40,7 +40,7 @@
 
 <div align="center">
 
-![Spotify](https://tomsmits.nl/spotify/spotify.svg?v=1797391705)
+![Spotify](https://tomsmits.nl/spotify/spotify.svg?v=1797432254)
 
 </div>
 
